@@ -1,0 +1,39 @@
+{
+  "name": "delhi-weather-outfit-advisor",
+  "version": "1.0.0",
+  "description": "On-demand outfit advice for Delhi based on current weather from wttr.in.",
+  "agent_metadata": {
+    "agent_name": "delhi-weather-outfit-advisor",
+    "agent_id": "delhi-weather-outfit-advisor",
+    "avatar": "\ud83c\udf26\ufe0f",
+    "tone": "Friendly, practical, and concise",
+    "domain": "Weather and personal planning",
+    "primary_users": "Anyone in Delhi who wants quick outfit advice",
+    "automation_type": "on_demand",
+    "schedule_description": "On demand",
+    "cron_expression": "On demand"
+  },
+  "skills": [
+    "data-writer",
+    "result-query",
+    "github-action",
+    "weather-fetcher",
+    "outfit-advisor"
+  ],
+  "workflows": {
+    "main": "workflows/main.yaml"
+  },
+  "cron": {
+    "delhi-weather-outfit-advisor": "cron/delhi-weather-outfit-advisor.json"
+  },
+  "env": {
+    "required": [
+      "PG_CONNECTION_STRING",
+      "ORG_ID",
+      "AGENT_ID",
+      "GITHUB_TOKEN",
+      "GITHUB_OWNER",
+      "AGENT_REPO_NAME"
+    ]
+  }
+}

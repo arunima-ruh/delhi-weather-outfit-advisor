@@ -1,0 +1,16 @@
+{
+  "name": "delhi-weather-outfit-advisor",
+  "enabled": true,
+  "schedule": {
+    "kind": "cron",
+    "expr": "On demand",
+    "tz": "UTC"
+  },
+  "sessionTarget": "isolated",
+  "wakeMode": "now",
+  "payload": {
+    "kind": "agentTurn",
+    "message": "Run the delhi-weather-outfit-advisor workflow",
+    "timeoutSeconds": 600
+  }
+}

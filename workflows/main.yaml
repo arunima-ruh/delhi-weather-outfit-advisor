@@ -1,0 +1,10 @@
+version: 1
+name: delhi-weather-outfit-advisor
+steps:
+  - id: weather-fetcher
+    type: skill
+    skill: weather-fetcher
+  - id: outfit-advisor
+    type: skill
+    skill: outfit-advisor
+    depends_on: [weather-fetcher]
